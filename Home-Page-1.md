@@ -1,3 +1,4 @@
 !Bienvenido!
 
-[Page 2](github.com/atvfry/Practica-Issues-Wiki/wiki/Home-Page-2)
+[Page 2](https://github.com/atvfry/Practica-Issues-Wiki/wiki/Home-Page-2)
+
